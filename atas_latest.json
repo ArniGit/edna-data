@@ -1,10 +1,10 @@
 {
   "source": "atas_novaexportprovwap_v1",
-  "pushed_at_utc": "2026-12-14T05:29:24Z",
-  "bar_timestamp": "2026-12-14 06:29",
+  "pushed_at_utc": "2026-12-14T05:30:04Z",
+  "bar_timestamp": "2026-12-14 06:30",
   "data": {
-    "TIMESTAMP": "2026-12-14 06:29",
-    "PRICE": 7104.0,
+    "TIMESTAMP": "2026-12-14 06:30",
+    "PRICE": 7105.25,
     "PRIOR_DAILY_HIGH": 7128.75,
     "PRIOR_DAILY_LOW": 6990.5,
     "PRIOR_DAILY_CLOSE": 7082.75,
@@ -38,8 +38,8 @@
     "W3_LOW": 0.0,
     "VWAP_DAILY": 7106.03,
     "VWAP_WEEKLY": 7106.03,
-    "VWAP_YTD": 7139.3,
-    "DELTA_CURRENT": -1.0,
-    "DELTA_CUMULATIVE": -110608.0
+    "VWAP_YTD": 7139.29,
+    "DELTA_CURRENT": 1.0,
+    "DELTA_CUMULATIVE": -109706.0
   }
 }
