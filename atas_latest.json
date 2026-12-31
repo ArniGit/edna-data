@@ -1,10 +1,10 @@
 {
   "source": "atas_novaexportprovwap_v1",
-  "pushed_at_utc": "2026-12-31T00:55:01Z",
-  "bar_timestamp": "2026-12-31 01:54",
+  "pushed_at_utc": "2026-12-31T01:00:01Z",
+  "bar_timestamp": "2026-12-31 02:00",
   "data": {
-    "TIMESTAMP": "2026-12-31 01:54",
-    "PRICE": 7384.0,
+    "TIMESTAMP": "2026-12-31 02:00",
+    "PRICE": 7384.25,
     "PRIOR_DAILY_HIGH": 7472.0,
     "PRIOR_DAILY_LOW": 7359.0,
     "PRIOR_DAILY_CLOSE": 7386.0,
@@ -19,11 +19,11 @@
     "PRIOR_RTH_POC": 7389.25,
     "DAILY_VAH": 7387.75,
     "DAILY_VAL": 7383.0,
-    "DAILY_POC": 7385.25,
+    "DAILY_POC": 7384.0,
     "GLOBEX_OPEN": 7387.75,
     "GLOBEX_VAH": 7387.75,
     "GLOBEX_VAL": 7383.0,
-    "GLOBEX_POC": 7385.25,
+    "GLOBEX_POC": 7384.0,
     "W1_HIGH": 7391.0,
     "W1_LOW": 7381.25,
     "W2_HIGH": 0.0,
@@ -36,10 +36,10 @@
     "IB_LOW": 0.0,
     "W3_HIGH": 0.0,
     "W3_LOW": 0.0,
-    "VWAP_DAILY": 7385.93,
+    "VWAP_DAILY": 7385.92,
     "VWAP_WEEKLY": 7416.82,
     "VWAP_YTD": 7416.85,
-    "DELTA_CURRENT": -1.0,
-    "DELTA_CUMULATIVE": -28888.0
+    "DELTA_CURRENT": 2.0,
+    "DELTA_CUMULATIVE": -28649.0
   }
 }
